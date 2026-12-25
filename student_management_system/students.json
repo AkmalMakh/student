@@ -1,0 +1,14 @@
+{
+    "Bob": {
+        "Math": 85,
+        "Science": 90
+    },
+    "Alex": {
+        "English": 78,
+        "History": 82
+    },
+    "Alice": {
+        "Math": 92,
+        "Science": 90
+    }
+}
